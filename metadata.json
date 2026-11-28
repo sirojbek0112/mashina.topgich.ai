@@ -1,0 +1,6 @@
+{
+  "name": "APPLO AI",
+  "description": "Sun'iy intellekt asosidagi zamonaviy avtomobil platformasi — surat orqali mashina aniqlash, narxlarni solishtirish va avto bozor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
